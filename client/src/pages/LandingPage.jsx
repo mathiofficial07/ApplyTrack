@@ -115,7 +115,7 @@ export default function LandingPage() {
                 <span className="size-2 rounded-full bg-emerald-500" />
                 A calmer way to manage your job search
               </div>
-              <h1 className="max-w-xl text-5xl font-black leading-[1.04] tracking-[-0.055em] text-slate-950 sm:text-6xl lg:text-7xl">
+              <h1 className="max-w-xl text-5xl font-bold leading-[1.04] tracking-[-0.04em] text-slate-950 sm:text-6xl lg:text-7xl">
                 Your next opportunity, <span className="text-indigo-600">in focus.</span>
               </h1>
               <p className="mt-6 max-w-lg text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
@@ -148,7 +148,7 @@ export default function LandingPage() {
         <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28" id="features">
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-indigo-600">Everything in one place</p>
-            <h2 className="mt-4 text-3xl font-black tracking-tight text-slate-950 sm:text-5xl">Less juggling. More forward motion.</h2>
+            <h2 className="mt-4 text-3xl font-bold tracking-[-0.04em] text-slate-950 sm:text-5xl">Less juggling. More forward motion.</h2>
             <p className="mt-5 text-base leading-7 text-slate-600">A lightweight workspace that keeps the important details close at hand.</p>
           </div>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
@@ -158,7 +158,7 @@ export default function LandingPage() {
                   <span className="grid size-12 place-items-center rounded-2xl bg-indigo-50 text-2xl font-bold text-indigo-600">{feature.icon}</span>
                   <span className="text-xs font-extrabold tracking-widest text-slate-300">{feature.number}</span>
                 </div>
-                <h3 className="mt-7 text-xl font-extrabold text-slate-900">{feature.title}</h3>
+                <h3 className="mt-7 text-xl font-bold tracking-tight text-slate-900">{feature.title}</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">{feature.description}</p>
               </article>
             ))}
@@ -170,7 +170,7 @@ export default function LandingPage() {
             <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
               <div>
                 <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-indigo-300">How it works</p>
-                <h2 className="mt-4 text-3xl font-black tracking-tight sm:text-5xl">A clearer search in three simple steps.</h2>
+                <h2 className="mt-4 text-3xl font-bold tracking-[-0.04em] sm:text-5xl">A clearer search in three simple steps.</h2>
               </div>
               <div className="grid gap-4 sm:grid-cols-3">
                 {[
@@ -193,7 +193,7 @@ export default function LandingPage() {
           <div className="grid gap-8 rounded-[2rem] bg-indigo-50 p-8 sm:p-12 lg:grid-cols-[1fr_auto] lg:items-center">
             <div className="max-w-2xl">
               <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-indigo-600">About ApplyTrack</p>
-              <h2 className="mt-4 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Make room for the work that moves you forward.</h2>
+              <h2 className="mt-4 text-3xl font-bold tracking-[-0.04em] text-slate-950 sm:text-4xl">Make room for the work that moves you forward.</h2>
               <p className="mt-4 leading-7 text-slate-600">ApplyTrack is a straightforward job-search companion for keeping application details, progress, and interview preparation from slipping through the cracks.</p>
             </div>
             <Link className="inline-flex items-center justify-center gap-2 rounded-full bg-indigo-600 px-7 py-3.5 text-sm font-extrabold text-white transition hover:bg-indigo-700" to={workspacePath}>
